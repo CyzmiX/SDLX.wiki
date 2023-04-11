@@ -44,7 +44,12 @@ if (mouseUp('L'))
     //do something else
 }
 ```
+### MouseMoved:
 
- 
+returns true when the player moves the mouse
+
+### Quit:
+
+returns true when the player quits the game
 
 
