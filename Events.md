@@ -7,7 +7,7 @@
 | check for key realese              | keyUp(KEY)               |
 | check if the mouse have been moved | mouseMoved()             |
 | check for mouse click              | mousePressed(BUTTON)     |
-| check for mouse ealese             | mouseUp(BUTTON)          |
+| check for mouse realese             | mouseUp(BUTTON)          |
 
 ## Events Arguments:
 
