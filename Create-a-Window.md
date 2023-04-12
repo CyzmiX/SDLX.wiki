@@ -1,7 +1,5 @@
 
 ---
-# Creating a window:
-
 To create a window in SDLX you need to make an instance of the class __Window__, like so:
 
 ```cpp
