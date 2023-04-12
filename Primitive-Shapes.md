@@ -1,7 +1,4 @@
 ---
-
-# Primitive Shapes:
-
 The current version of SDLX (alpha1 / 0.0.1) offers functionnality to draw Rectangles and Lines:
 
 ## Rectangles:
